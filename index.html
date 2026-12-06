@@ -32,5 +32,16 @@ p { color: #cbd5e1; }
 <p>دستیار هوشمند شخصی تو</p>
 <p>به‌زودی با امکانات جدید برمی‌گردم.</p>
 </div>
+  
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("PANI Service Worker Ready"))
+      .catch((error) => console.error("PANI Error:", error));
+  });
+}
+</script>
+  
 </body>
 </html>
