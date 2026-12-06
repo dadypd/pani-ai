@@ -1,0 +1,14 @@
+
+{
+  "name": "PANI - دستیار شخصی",
+  "short_name": "پانی",
+  "description": "دستیار هوشمند شخصی فارسی زبان",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827"
+}
