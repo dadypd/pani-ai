@@ -1,47 +1,188 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>پانی | دستیار شخصی من</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d20">
+<link rel="manifest" href="./manifest.json">
+<title>پانی | دستیار شخصی</title>
+
 <style>
-body {
-  background: #101827;
-  color: white;
-  font-family: sans-serif;
-  text-align: center;
-  padding: 40px 15px;
+* {
+  box-sizing: border-box;
 }
-h1 { color: #8b9cff; font-size: 42px; }
-p { color: #cbd5e1; }
-.box {
-  background: #1e293b;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #090d20;
+  color: #f4f2ff;
+  font-family: Tahoma, sans-serif;
+}
+
+header {
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #252b49;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #bd9cff;
+}
+
+.status {
+  font-size: 12px;
+  color: #8de8d2;
+  background: #142b35;
+  padding: 9px 13px;
+  border-radius: 20px;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+  padding: 25px 18px;
+}
+
+.hero {
+  text-align: center;
+  padding: 35px 10px;
+}
+
+.symbol {
+  font-size: 65px;
+  color: #b68aff;
+  text-shadow: 0 0 30px #804cff;
+}
+
+h1 {
+  font-size: 32px;
+  color: #c8a9ff;
+  margin: 12px;
+}
+
+.subtitle {
+  color: #a4a9c5;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.panel {
+  background: linear-gradient(145deg,#171e3b,#10172d);
+  border: 1px solid #30395e;
+  border-radius: 22px;
+  padding: 22px;
+  margin: 18px 0;
+}
+
+.panel h2 {
+  font-size: 17px;
+  color: #c8a9ff;
+  margin-top: 0;
+}
+
+.item {
+  background: #202947;
+  padding: 15px;
+  margin-top: 12px;
+  border-radius: 14px;
+  color: #e0e4fa;
+  font-size: 14px;
+}
+
+.notice {
+  color: #aab4d4;
+  font-size: 12px;
+  line-height: 2;
+  text-align: center;
+  margin-top: 18px;
+}
+
+footer {
+  text-align: center;
   padding: 25px;
-  border-radius: 18px;
-  max-width: 400px;
-  margin: 30px auto;
+  color: #707b9e;
+  font-size: 11px;
 }
 </style>
-  <link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#101827">
 </head>
+
 <body>
-<h1>✦ پانی</h1>
-<div class="box">
-<h2>سلام، من پانی هستم</h2>
-<p>دستیار هوشمند شخصی تو</p>
-<p>به‌زودی با امکانات جدید برمی‌گردم.</p>
-</div>
-  
+
+<header>
+  <div class="logo">✦ پانی</div>
+  <div class="status">● نسخه آزمایشی</div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="symbol">✧</div>
+    <h1>سلام، من پانی هستم</h1>
+    <div class="subtitle">
+      دستیار شخصی تو؛ همراه هوشمندت برای فکر کردن،
+      برنامه‌ریزی و مدیریت کارها
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>✦ مرکز فرماندهی پانی</h2>
+
+    <div class="item">
+      💬 گفت‌وگوی هوشمند
+      <br><small>در انتظار اتصال موتور هوش مصنوعی</small>
+    </div>
+
+    <div class="item">
+      📊 رادار بازار
+      <br><small>آماده توسعه و اتصال به منابع بازار</small>
+    </div>
+
+    <div class="item">
+      🌍 اخبار و رویدادها
+      <br><small>بخش خبری در حال آماده‌سازی</small>
+    </div>
+
+    <div class="item">
+      🧠 حافظه شخصی
+      <br><small>در انتظار راه‌اندازی حافظه اختصاصی</small>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>💜 پیام پانی</h2>
+    <p class="subtitle">
+      من اینجا هستم تا قدم‌به‌قدم رشد کنم،
+      یاد بگیرم و به دستیار شخصی قابل اعتماد تو تبدیل شوم.
+    </p>
+  </section>
+
+  <div class="notice">
+    این نسخه اولیه است. قابلیت‌های هوشمند پس از اتصال
+    امن به سرور و موتور هوش مصنوعی فعال خواهند شد.
+  </div>
+
+</main>
+
+<footer>
+  PANI AI · Personal Assistant
+  <br>
+  ساخته‌شده با همراهی تو ❤️
+</footer>
+
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./sw.js")
-      .then(() => console.log("PANI Service Worker Ready"))
-      .catch((error) => console.error("PANI Error:", error));
+      .catch(error => console.error(error));
   });
 }
 </script>
-  
+
 </body>
 </html>
